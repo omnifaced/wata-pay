@@ -1,0 +1,57 @@
+{
+  "name": "wata-pay",
+  "version": "1.0.2",
+  "description": "Runtime-agnostic TypeScript client for the WATA payment gateway API",
+  "license": "MIT",
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/omnifaced/wata-pay.git"
+  },
+  "bugs": {
+    "url": "https://github.com/omnifaced/wata-pay/issues"
+  },
+  "homepage": "https://github.com/omnifaced/wata-pay#readme",
+  "author": {
+    "name": "omnifaced",
+    "url": "https://github.com/omnifaced"
+  },
+  "keywords": [
+    "wata",
+    "payment",
+    "payment-gateway",
+    "api-client",
+    "typescript",
+    "runtime-agnostic",
+    "webhooks",
+    "acquiring",
+    "sbp",
+    "refund"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "format": "biome format --write",
+    "lint": "biome lint --write"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.10",
+    "typescript": "^5.8"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}

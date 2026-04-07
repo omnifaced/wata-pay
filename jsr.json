@@ -1,0 +1,9 @@
+{
+  "name": "@omnifaced/wata-pay",
+  "version": "1.0.2",
+  "license": "MIT",
+  "exports": "./src/index.ts",
+  "publish": {
+    "include": ["src", "LICENSE", "README.md"]
+  }
+}
